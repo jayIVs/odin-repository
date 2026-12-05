@@ -1,2 +1,2 @@
 # odin-repository
-website about recipes to fulfil the odin project
+website about recipes to fulfill the odin project
